@@ -4,7 +4,7 @@ permalink: /stories/yawn-the-pain-away/
 title: Yawn The Pain Away
 author: map-layout-layouts-author-njk-role-author-permalink-authors-teodora-lazarevska-name-teodora-lazarevska-bio-bio-coming-soon
 illustrator: map-layout-layouts-author-njk-role-illustrator-bio-viktoria-urucheva-is-a-programmer-by-title-but-an-artist-by-heart-her-work-ranging-from-concept-art-for-games-illustrations-and-graphic-and-brand-des
-date: 2026-10-21T13:37:00.000+03:00
+date: 2026-11-29T10:17:00.000+02:00
 imageAspect: landscape
 image: /assets/uploads/img_3754.jpg
 showTopImage: true
