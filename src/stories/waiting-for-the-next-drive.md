@@ -4,7 +4,7 @@ permalink: /stories/waiting-for-the-next-drive/
 title: Waiting For The Next Drive
 author: map-layout-layouts-author-njk-role-author-permalink-authors-ilen-belyanova-name-ilen-belyanova-bio-bio-coming-soon
 photographer: map-layout-layouts-author-njk-role-author-permalink-authors-ilen-belyanova-name-ilen-belyanova-bio-bio-coming-soon
-date: 2026-11-08T20:05:00.000+02:00
+date: 2026-10-30T20:05:00.000+02:00
 imageAspect: landscape
 image: /assets/uploads/_dsf8181.jpg
 showTopImage: false
