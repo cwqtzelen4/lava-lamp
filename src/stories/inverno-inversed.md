@@ -47,7 +47,7 @@ Sirocco, Boreas, and all the winds in battle.
 
 This is winter, but it brings joy.
 
- **  *                                                  – Antonio Vivaldi***
+ **   *                                                 – Antonio Vivaldi***
 
 <div class="video-embed video-framed">
 <div class="video-screen"><iframe src="https://www.youtube-nocookie.com/embed/Nefs9MoeYOs" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
@@ -64,7 +64,11 @@ Spring might seem to offer more to be said, but I do not find in it the conflict
 
 I used to think Vivaldi’s poem was about the fear of ending, the fear of things stopping and never resuming their flow again. It seemed only natural: “we” either run so as not to freeze or we walk carefully “for fear of falling.” Whatever the case, there is always fear. If you walk too fast, if you are too heavy, the ice will break and you will fall and drown. But then what is ice, if not water that looks dead? And what is the water underneath the ice, if not water that is, so to speak, *alive*? Then, the fear of death seems more about the fear of sinking into life.
 
-Why would such a depiction of winter “bring joy”? What is it about one’s struggle to move, to keep moving through a storm that can ultimately be the source of happiness? When one chooses to walk blindly into the dark with the hope to eventually reach the light, one follows a vision of light. This vision of *not here and not now* is what maintains one’s strength to keep walking here and now – until light floods the scene.
+<figure class="inline-float inline-float-right inline-float-small">
+<img src="/assets/uploads/inverno-dancer-2.png" alt="">
+</figure>
+
+Why would such a depiction of winter “bring joy?" What is it about one’s struggle to move, to keep moving through a storm that can ultimately be the source of happiness? When one chooses to walk blindly into the dark with the hope to eventually reach the light, one follows a vision of light. This vision of *not here and not now* is what maintains one’s strength to keep walking here and now – until light floods the scene.
 
 Walking through winter, is it spring one thinks about? I have never seen it that way. It is not spring that brings hope, it is one’s ability to see what is underneath the snow. Spring is not the opposite of winter. Spring is winter melted. So one’s hope of reaching the light seems a bit naïve. Logical, but incomplete. Light shimmers in darkness, life issues in death, warmth lies in the snow, the seed of a flower bides its time in the frozen soil.
 
@@ -81,10 +85,6 @@ Snow falls, Vivaldi writes a poem. Snow falls, a musical piece appears. Snow kee
 Whenever I watch the last part of Crystal Pite’s *Seasons’ Canon,* I am swept away by its grandeur. We are used to saying nature does this or that, oceans move, birds fly, flowers bloom… We talk of mountains and trees when looking at them each as a whole – this is where the wildness and the beauty of it come together. The wholeness of things stands before us. We say this leaf here – this is nature. This wind is nature, this wave is nature. But we rarely say this person is nature. The way he moves is nature. The way she turns is nature. We tend to look at people as individuals. Even if we are looking at a crowd, slowly and gradually we reconstruct a somebody. So the wave gets divided into droplets. And though the wave is in a way a combination of droplets, when you are in it, it is difficult to see yourself as part of it.
 
 The choreography of Pite deliberately aims to let go of the individual and look at things as a whole. Each dancer is like a tiny fractal, a part of the human wave and a smaller wave inside of it. Everyone moves led by the same voice, the difference is only a delay in time. But is it not precisely through the delay of time that we can perceive movement?
-
-<figure class="inline-float inline-float-right inline-float-small">
-<img src="/assets/uploads/inverno-dancer-2.png" alt="A dancer standing with arms open">
-</figure>
 
 Vivaldi’s poem and Pite’s choreography say the same words, but speak through different voices. In the poem one thinks of the movement of a human being within winter. In the dance one sees the movement of winter within a human body. The differences are obvious – one speaks through words, the other through human motion. One gives the impression of a slow, heavy journey, the other is the storm that opens the way. It is all beautiful. You feel like you are freezing when you are in it, but when you are being the storm it is only matter changing its form.
 
