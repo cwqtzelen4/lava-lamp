@@ -4,7 +4,7 @@ permalink: /stories/bittersalty-memory/
 title: Bittersalty Memory
 author: bilyana-spasova
 illustrator: map-layout-layouts-author-njk-role-illustrator-name-mariam-melikishvili-photo-assets-uploads-pic-png-bio-mariam-is-a-jmc-major
-date: 2026-10-18T23:17:00.000+03:00
+date: 2026-10-14T15:17:00.000+03:00
 imageAspect: landscape
 image: /assets/uploads/3copy.jpeg
 showTopImage: false
