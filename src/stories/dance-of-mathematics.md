@@ -4,7 +4,7 @@ permalink: /stories/mathematics/
 title: Dance of Math
 author: lyubomir-yanchev
 illustrator: map-layout-layouts-author-njk-role-illustrator-bio-viktoria-urucheva-is-a-programmer-by-title-but-an-artist-by-heart-her-work-ranging-from-concept-art-for-games-illustrations-and-graphic-and-brand-des
-date: 2026-09-10T13:59:00.000+03:00
+date: 2026-10-17T13:59:00.000+03:00
 imageAspect: landscape
 image: /assets/uploads/cover-for-math.png
 showTopImage: false
