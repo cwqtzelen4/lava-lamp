@@ -29,8 +29,6 @@ To spend happy and quiet days near the fire,
 
 While, outside, the rain soaks hundreds.
 
- 
-
 *III. Allegro*
 
 We walk on the ice with slow steps,
@@ -49,7 +47,7 @@ Sirocco, Boreas, and all the winds in battle.
 
 This is winter, but it brings joy.
 
- ** *                                                   – Antonio Vivaldi***
+ **  *                                                  – Antonio Vivaldi***
 
 <div class="video-embed video-framed">
 <div class="video-screen"><iframe src="https://www.youtube-nocookie.com/embed/Nefs9MoeYOs" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
@@ -98,6 +96,6 @@ The paradox of winter is that on the outside it may look frozen, but inside, lif
 <img src="/assets/uploads/inverno-antlers-only.png" alt="A pair of deer antlers">
 </figure>
 
-Does winter really “bring joy”? Look carefully enough, and you can see life melting away the ice. Life is expressed through movement – of words, notes, legs, arms and whole bodies. All is always moving, all is always shifting. No such thing as stillness exists, its appearance is movement delayed in time. What seems terrifying, only seems to be unmoving. The cage of one’s winter imprisonment in that sense is like a frozen sculpture. It looks rigid and cold, but inside of it so much is happening. The ice melts. It will become a lake in the forest. And just like a young deer, I will step forward, drink from it and breathe out. Oh, how refreshing!
+Does winter really “bring joy?" Look carefully enough, and you can see life melting away the ice. Life is expressed through movement – of words, notes, legs, arms and whole bodies. All is always moving, all is always shifting. No such thing as stillness exists, its appearance is movement delayed in time. What seems terrifying, only seems to be unmoving. The cage of one’s winter imprisonment in that sense is like a frozen sculpture. It looks rigid and cold, but inside of it so much is happening. The ice melts. It will become a lake in the forest. And just like a young deer, I will step forward, drink from it and breathe out. Oh, how refreshing!
 
 *This essay originally appeared in AUBG Today.*
