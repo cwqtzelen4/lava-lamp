@@ -2,6 +2,8 @@
 permalink: _redirects
 eleventyExcludeFromCollections: true
 ---
+{#- stories whose address changed: old links and printed QR codes keep working #}
+/stories/group-chat/ /stories/buffalo-heart/ 301
 {%- for a in collections.authors %}
 {%- set oldUrl = "/authors/" + a.data.authorSlug + "/" %}
 {%- if a.url != oldUrl %}
