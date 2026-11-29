@@ -21,7 +21,7 @@ She mixes coarse salt with cold water and gently spreads it on my forehead befor
 
 She goes on and on about how my saints and guardians never protect me from evil. Her solution to this dilemma is that I should always wear my underwear inside-out.  I don’t ask questions. I just do as she says. I always end up feeling better afterwards. For the majority of my life, I thought it was a placebo. Now I’m not so sure.
 
- My grandmother, Divna, learned about pagan and Slavic healing rituals from her cousin, Divna, who learned them from her grandmother (perhaps also Divna?). My mother and aunt learned it from her, and so did my sister. It just so happened that I never got the memo. Yesterday I called her and asked why she never taught me how to do it, but she taught my sister. She said, “ Well, I don’t know, you didn’t really seem interested.” But I was interested. I am interested.
+My grandmother, Divna, learned about pagan and Slavic healing rituals from her cousin, Divna, who learned them from her grandmother (perhaps also Divna?). My mother and aunt learned it from her, and so did my sister. It just so happened that I never got the memo. Yesterday I called her and asked why she never taught me how to do it, but she taught my sister. She said, “Well, I don’t know, you didn’t really seem interested.” But I was interested. I am interested.
 
 The rules of learning the rituals, according to my grandmother, vary from region to region. In the general Eastern region of North Macedonia, more particularly, in her village, Dzvegor, it is crucial that these rituals are taught by a relative before the young girls get their first period. Or it can be done after menopause. The most important step is that it is done in secret. Nobody should speak about the rituals or what is being whispered during them. Although I know that this secrecy was most likely for keeping the rituals special and sacred, another possible reason for this could be keeping me out of the loop. 
 
@@ -35,7 +35,7 @@ I wish I knew their secret language, or what the significance of salt is, or why
 
 In my particular case, due to the failure of my saints, my baba says that I have a lot of *urotsi*, her specialty. The closest concept to this would be the evil eye, or the fear of envy. Except that instead of an eye-shaped talisman, or the so-called nazar, we have a spiritual protector, a saint. Many Balkans claim that people with blue eyes tend to spread *urotsi*, perhaps it is somehow connected with the evil eye? In fairness, anyone can spread them. In some cases, even calling a newborn cute holds the grave danger of giving them *urotsi*. In that situation, all you need to do is… spit on them three times. 
 
-Helpful things superstitious people do to avoid *urotsi*, as suggested by my baba, are wearing their undergarments upside-down, making a small invisible hole in their clothes, and even wearing different socks. In other regions, these healers use lead or wax to get rid of evil energy. Unfortunately, we come from the poorer villages, where people add rice to moussaka when they do not have enough meat, so salt and water had to be good enough to ‘break the spell.’
+Helpful things superstitious people do to avoid *urotsi*, as suggested by my baba, are wearing their undergarments upside-down, making a small invisible hole in their clothes, and even wearing different socks. In other regions, these healers use lead or wax to get rid of evil energy. Unfortunately, we come from the poorer villages, where people add rice to moussaka when they do not have enough meat, so salt and water had to be good enough to "break the spell."
 
 <figure class="inline-float inline-float-right inline-float-small">
 <img src="/assets/uploads/img_3790.png" alt="A matchbox and burning matches with smoke">
@@ -51,7 +51,7 @@ After an insightful conversation with a couple who was blessed enough to have a 
 
 Growing up, I never truly believed in these rituals. I liked watching the Magic School Bus and finding out fun facts and logical processes, like how rain forms, or how plants create their own food. Later I read about things like placebo effects, confirmation biases, and other psychological explanations about things that seemed like magic. And yet, every time one of these rituals was performed on me, I felt relieved. I felt lighter. I felt like something in me shifted. Every time one of these healers stopped yawning, the pressure in my temples eased, and my shoulders relaxed. No matter how much I claim that it is all made up, I feel my cynicism fade away each time. 
 
- But maybe it doesn’t matter if I believe it or not. Maybe what matters is the act of giving away your discomfort to someone who has spent decades believing they can carry it for you.
+But maybe it doesn’t matter if I believe it or not. Maybe what matters is the act of giving away your discomfort to someone who has spent decades believing they can carry it for you.
 
 \*\**
 
@@ -89,7 +89,7 @@ The curious thing is that the practices survived communism too, when Macedonia w
 
 This tension around religion led people who needed to believe in something to look for a new outlet. This was particularly resonant with uneducated people from rural areas, such as my grandmother, who never finished middle school. The absence of organized religion allowed old pagan practices to spread. 
 
- When something unexplainable happened, and they couldn’t pray for everything to be okay, the next best thing was to go to a healer. Even if they might not possess any actual ‘healing powers,’ they still gave the general public at least some peace of mind.
+When something unexplainable happened, and they couldn’t pray for everything to be okay, the next best thing was to go to a healer. Even if they might not possess any actual ‘healing powers,’ they still gave the general public at least some peace of mind.
 
 Strangely, Tito wasn’t completely against these healers like he was against the church, or so the story goes. A famous legend had spread throughout Yugoslavia that Tito himself used to visit these healers and ask for all the bad energy to be removed, though this information is purely speculative. 
 
