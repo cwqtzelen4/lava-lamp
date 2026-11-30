@@ -434,15 +434,24 @@ button{ font: inherit; background: none; border: none; cursor: pointer; color: i
   margin: 0;
 }
 
-/* "Coming soon" on the Print page: below the title and its line, bigger than it, black, same font as "Join our dispatch" */
+/* the message on the Print page (until the first issue is added): below the title and its line,
+   black, same font as "Join our dispatch" */
 .print-soon{
+  max-width: 30ch;
   margin: clamp(32px, 5vw, 48px) 0 0;
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: clamp(44px, 7vw, 76px);
-  line-height: 1.1;
+  font-size: clamp(26px, 3.6vw, 40px);
+  line-height: 1.25;
   color: var(--ink);
+  text-wrap: balance; /* lines of even length, no single word left alone on the last line */
 }
+.print-soon a{
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+.print-soon a:hover{ color: var(--ink-soft); }
 
 .search-wrap{
   position: relative;
