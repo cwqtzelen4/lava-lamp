@@ -691,6 +691,13 @@ button{ font: inherit; background: none; border: none; cursor: pointer; color: i
   margin-left: auto;
   margin-right: auto;
 }
+/* a full-width picture never floats: it sits on its own line, text above and below it */
+.article-body .inline-float-full,
+.prose .inline-float-full{
+  float: none;
+  clear: both;
+  margin: 24px 0;
+}
 .prose::after{ content: ""; display: block; clear: both; }
 @media (max-width: 560px){
   .article-body .inline-float,

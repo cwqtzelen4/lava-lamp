@@ -10,8 +10,6 @@ image: /assets/uploads/_dsf8181.jpg
 showTopImage: false
 topImage: ""
 ---
-![]()
-
 <figure class="inline-float inline-float-left inline-float-full">
 <img src="/assets/uploads/_dsf8181.jpg" alt="">
 </figure>

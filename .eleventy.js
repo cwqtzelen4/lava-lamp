@@ -57,12 +57,19 @@ module.exports = function (eleventyConfig) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
     const start = content.indexOf('<article class="article-body');
     if (start === -1) return content;
-    const open = content.indexOf("<p>", start);
-    const close = content.indexOf("</p>", open);
-    if (open === -1 || close === -1) return content;
-    const text = content.slice(open + 3, close).replace(/<[^>]*>/g, "").trim();
-    const cls = text.length >= 220 ? "opening drop-cap" : "opening";
-    return content.slice(0, open) + `<p class="${cls}">` + content.slice(open + 3);
+    // the first paragraph that has words in it (skips empty ones, e.g. a paragraph holding only a picture)
+    let open = content.indexOf("<p>", start);
+    while (open !== -1) {
+      const close = content.indexOf("</p>", open);
+      if (close === -1) return content;
+      const text = content.slice(open + 3, close).replace(/<[^>]*>/g, "").trim();
+      if (text) {
+        const cls = text.length >= 160 ? "opening drop-cap" : "opening"; // about two full lines beside the tall letter
+        return content.slice(0, open) + `<p class="${cls}">` + content.slice(open + 3);
+      }
+      open = content.indexOf("<p>", close);
+    }
+    return content;
   });
 
   eleventyConfig.addPassthroughCopy({ "src/favicon.jpg": "favicon.jpg" });
