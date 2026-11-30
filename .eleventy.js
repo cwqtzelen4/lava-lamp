@@ -135,7 +135,7 @@ module.exports = function (eleventyConfig) {
       if (s.data.audio === slug) roles.add("Audio");
     });
     const rank = (r) => (ROLE_ORDER.indexOf(r) === -1 ? ROLE_ORDER.length : ROLE_ORDER.indexOf(r));
-    return [...roles].sort((a, b) => rank(a) - rank(b)).join(" / ");
+    return [...roles].sort((a, b) => rank(a) - rank(b)).join(", ");
   });
 
   // Credit lines under an article title. One role per person reads "Written by X", "Illustrations by Y";
