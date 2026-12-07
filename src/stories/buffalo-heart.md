@@ -30,7 +30,7 @@ My grandma is a tiny woman. Sometimes I would lose her figure among the tomato p
 <img src="/assets/uploads/atlasgotsedelchevandkavarna-cropped.png" alt="">
 </figure>
 
-She was born in Gotse Delchev, a city in the southwest of Bulgaria. The fifth of eight children, and among the few to have a higher education. She was a high school teacher. Maybe that’s the reason we’d spend hours playing our favorite game, a student and a teacher. I would take her old atlas, and teach her for hours, pretending I knew everything and she —pretending that she knew nothing. She had just finished her studies when she met my granddad, who was part of the border military. She would move with him around Bulgaria, when they finally settled in his hometown, Kavarna, a small port city on the Northern Black Sea coast. My freedom island and my grandma’s port.
+She was born in Gotse Delchev, a city in the southwest of Bulgaria. The fifth of eight children, and among the few to have a higher education. She was a high school teacher. Maybe that’s the reason we’d spend hours playing our favorite game, a student and a teacher. I would take her old atlas, and teach her for hours, pretending I knew everything and she — pretending that she knew nothing. She had just finished her studies when she met my granddad, who was part of the border military. She would move with him around Bulgaria, when they finally settled in his hometown, Kavarna, a small port city on the Northern Black Sea coast. My freedom island and my grandma’s port.
 
 I wouldn’t pay much attention to her remarks when I went out to play with my friends.
 
