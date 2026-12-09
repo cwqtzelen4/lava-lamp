@@ -8,21 +8,21 @@ imageAspect: landscape
 image: /assets/uploads/ihh_9051.jpg
 showTopImage: false
 ---
-Inside the vinyl pressing plant, the work settles into the body before it settles into thought. Heat gathers around the machines. Eyes get sore from sending emails. Hands move quickly. The same motions repeat - lift, place, adjust - though never quite identically. A record warps, keyboard clicks, something jams. The work demands attention in short, constant bursts.
+Inside the vinyl pressing plant, the work settles into the body before it settles into thought. Heat gathers around the machines. Eyes get sore from sending emails. Hands move quickly. The same motions repeat – lift, place, adjust – though never quite identically. A record warps, keyboard clicks, something jams. The work demands attention in short, constant bursts.
 
-Time compresses. You look up, it’s three in the afternoon - the day has already moved on without you.
+Time compresses. You look up, it’s three in the afternoon – the day has already moved on without you.
 
-This is where Iliya Grigorov, better known by his rap pseudonym - Grigovor, spends much of his time nowadays. It’s the only vinyl factory in the Balkans, founded in 2025 in Bulgaria, and it’s called [Rakamakafon](https://rakamakafon.eu/). It has the capacity to press 20,000 records a month, making it the first of its kind in the country since the 1990s. The name was supposed to be different at first, but copyright issues led them to this one.
+This is where Iliya Grigorov, better known by his rap pseudonym – Grigovor, spends much of his time nowadays. It’s the only vinyl factory in the Balkans, founded in 2025 in Bulgaria, and it’s called [Rakamakafon](https://rakamakafon.eu/). It has the capacity to press 20,000 records a month, making it the first of its kind in the country since the 1990s. The name was supposed to be different at first, but copyright issues led them to this one.
 
 ![Personal archive.](/assets/uploads/ihh_8937.jpg)
 
-“We wanted to call it ‘Sofia Press,’ but we couldn’t. So, we chose something funny - to remind ourselves not to take it too seriously.”
+“We wanted to call it ‘Sofia Press,’ but we couldn’t. So, we chose something funny – to remind ourselves not to take it too seriously.”
 
 Music there is physical: pressed into shape, cooled, stacked, boxed. It has its own sharp edges, it holds its weight. A finished form you can hold. The magic of sound packed into a 150-gram plate.
 
 The music he makes outside the factory behaves differently, though. There, the process is less obedient. Sometimes it refuses to happen at all. That might sound like a problem. For him, it’s the condition of the work.
 
-[Grigovor](https://open.spotify.com/artist/0zPqnt6HE9KMcndhYl0U9R?si=1YlZrtRBQWK04beyN7rwVg) is a Sofia-based rapper and is one of the most prominent figures in the Bulgarian hip-hop scene. His process and writing resist the conventional trend. He tends to work inward, not outward. His lyrics move between the abstract and the concrete, often circling questions of control, identity, and attention. At the same time, he tries to not take things too seriously and can make a song about something as simple as his messy apartment or his trusty old iPhone. He avoids obvious influences, not out of principle but out of necessity - whatever he is trying to reach, he believes cannot be borrowed.
+[Grigovor](https://open.spotify.com/artist/0zPqnt6HE9KMcndhYl0U9R?si=1YlZrtRBQWK04beyN7rwVg) is a Sofia-based rapper and is one of the most prominent figures in the Bulgarian hip-hop scene. His process and writing resist the conventional trend. He tends to work inward, not outward. His lyrics move between the abstract and the concrete, often circling questions of control, identity, and attention. At the same time, he tries to not take things too seriously and can make a song about something as simple as his messy apartment or his trusty old iPhone. He avoids obvious influences, not out of principle but out of necessity – whatever he is trying to reach, he believes cannot be borrowed.
 
 <figure class="inline-float inline-float-right inline-float-medium">
 <img src="/assets/uploads/ihh_9476.jpg" alt="">
@@ -45,17 +45,17 @@ His early lyrics were built purely around rhyme. Meaning came second, if at all.
 
 “At first, it was just rhymes,” he says. “I didn’t really care what I was saying.”
 
-That approach didn’t hold. Over time, the structure remained, but the priority shifted. The question went from “Does it rhyme?” to “Is it mine?” That shift - from control over form to uncertainty about meaning - still defines how he writes.
+That approach didn’t hold. Over time, the structure remained, but the priority shifted. The question went from “Does it rhyme?” to “Is it mine?” That shift – from control over form to uncertainty about meaning - still defines how he writes.
 
 Now, in 2026, he has been making music for over a decade, releasing multiple albums both solo and as part of “So Called Crew.”
 
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 His writing doesn’t follow a schedule. There are periods when inspiration strikes, and words come quickly, but sometimes that's not the case.
 
 “Most of the time, nothing comes out.”
 
-When it does, it starts loosely. Ideas appear without clear structure - fragments, images, partial thoughts. He writes them down without trying to organize them immediately. The shaping comes later: cutting, rearranging, testing what works.
+When it does, it starts loosely. Ideas appear without clear structure – fragments, images, partial thoughts. He writes them down without trying to organize them immediately. The shaping comes later: cutting, rearranging, testing what works.
 
 “In the beginning, it’s chaos,” he says. “Then you try to see what stays.”
 
@@ -63,19 +63,19 @@ Forcing music rarely works. If anything, it interrupts the process.
 
 “You can’t push it,” he says. “If you do, it loses something.”
 
-What he is working toward is difficult to define even for him: a way of sounding novel without becoming unrecognizable to himself. He describes it as a kind of “rebirth” - not a rejection of what came before, but an attempt to build something new in the most genuine way.
+What he is working toward is difficult to define even for him: a way of sounding novel without becoming unrecognizable to himself. He describes it as a kind of “rebirth” – not a rejection of what came before, but an attempt to build something new in the most genuine way.
 
 That effort shows up in the shift in his writing. His more mature work leans toward abstraction - complex ideas, internal states, and impressions. More recent lyrics move toward objects and images, specific feelings and themes, physical details and story-lines. The important part for him is to be honest with himself from the beginning.
 
-“If you start from something small - something personal - it hits harder. People connect to it more. We’re not as unique as we think.”
+“If you start from something small – something personal – it hits harder. People connect to it more. We’re not as unique as we think.”
 
 This subtle aspect alters the weight of the work. It anchors it in experiences you can recognize. This specificity forms a mountain of ideas, stories, and meaning behind the songs, making their influence on the listener stronger.
 
-He applies the same philosophy to his life. He treats it as an improvisation. The way an artist would start writing a song - playing a few notes, forming a melody, making a simple beat, jotting down some lyrics to use as a mental trampoline, and then refining them later. He starts any big project in the same way, most recently Rakamakafon.  Random unserious conversations with his mates are actually what led him to establish the whole business.
+He applies the same philosophy to his life. He treats it as an improvisation. The way an artist would start writing a song – playing a few notes, forming a melody, making a simple beat, jotting down some lyrics to use as a mental trampoline, and then refining them later. He starts any big project in the same way, most recently Rakamakafon.  Random unserious conversations with his mates are actually what led him to establish the whole business.
 
 ![Iliya handling a record in Rakamakafon. Personal archive.](/assets/uploads/ihh_9420.jpg)
 
-One of the clearest examples of his writing approach is the track “[Bez Dni](https://open.spotify.com/track/36IDGoiq7xGRugkb0HnqcV?si=c9745324696a4e3d).” The title itself shifts depending on how you read it. Separated - the words translate from Bulgarian to “without days.” Put together as one word, they become “bezdni”, meaning “abyss.” The ambiguity is not decorative - it defines the song itself.
+One of the clearest examples of his writing approach is the track “[Bez Dni](https://open.spotify.com/track/36IDGoiq7xGRugkb0HnqcV?si=c9745324696a4e3d).” The title itself shifts depending on how you read it. Separated – the words translate from Bulgarian to “without days.” Put together as one word, they become “bezdni”, meaning “abyss.” The ambiguity is not decorative – it defines the song itself.
 
 The track began as a deliberate constraint when Gena was making an album and had an idea for a song about death. Then Jluch and Grigovor started brainstorming what they could write about. Jluch thought of an old friend who had died at a young age, but Grigovor couldn’t come up with something right away.
 
@@ -95,9 +95,9 @@ Things were going well, but for some reason Grigovor couldn’t resolve his seco
 
 “It was too good,” he says. “He didn’t know how to continue.”
 
-Then Jluch, instead of trying to match the completeness of Grigovor, pulled out a sketch of a lullaby song for his daughter and both of them instantly felt that - yes, that would fit perfectly. That’s how the end of the album came to be.
+Then Jluch, instead of trying to match the completeness of Grigovor, pulled out a sketch of a lullaby song for his daughter and both of them instantly felt that – yes, that would fit perfectly. That’s how the end of the album came to be.
 
-“I wrote it drunk and happy,” says Jluch. “That feeling - that’s why you make music.”
+“I wrote it drunk and happy,” says Jluch. “That feeling – that’s why you make music.”
 
 There is no clear explanation for why it works. It simply does.
 
@@ -113,7 +113,7 @@ That difference between immediate and delayed feedback, between visible and invi
 
 It also shapes how he listens.
 
-For Grigovor, the distinction between digital and analog music is not just technical. It’s behavioral and almost ritual. After decades of digital convenience, the format has returned with unexpected force. He sees it less as nostalgia and more as a correction - restoring a need for a different kind of attention. Streaming allows for constant interruption - skipping, switching, fragmenting that attention.
+For Grigovor, the distinction between digital and analog music is not just technical. It’s behavioral and almost ritual. After decades of digital convenience, the format has returned with unexpected force. He sees it less as nostalgia and more as a correction – restoring a need for a different kind of attention. Streaming allows for constant interruption – skipping, switching, fragmenting that attention.
 
 <figure class="inline-float inline-float-left inline-float-medium">
 <img src="/assets/uploads/ihh_9031.jpg" alt="">
@@ -126,7 +126,7 @@ Vinyl demands something else.
 
 “You put it on and let it play.”
 
-There is no immediate exit. The listener is required to sit with the work as it unfolds. That condition - limited control over the experience - mirrors, in some way, the process of making the music itself.
+There is no immediate exit. The listener is required to sit with the work as it unfolds. That condition – limited control over the experience – mirrors, in some way, the process of making the music itself.
 
 On stage, the tension shifts again.
 
@@ -136,7 +136,7 @@ The difficulty is not the audience. It is the gap between intention and executio
 
 Giving too much attention to one means ignoring the other. Grigovor still hasn’t figured out how to balance them.
 
-His understanding of success is similarly restrained. It is not tied to scale or visibility, but to continuity - the ability to keep working without compromising the conditions that make the work possible.
+His understanding of success is similarly restrained. It is not tied to scale or visibility, but to continuity – the ability to keep working without compromising the conditions that make the work possible.
 
 Art comes first, but it isn’t isolated from reality. Practicality might not lead the creative process, but it persists.
 
