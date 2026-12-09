@@ -45,11 +45,11 @@ His early lyrics were built purely around rhyme. Meaning came second, if at all.
 
 “At first, it was just rhymes,” he says. “I didn’t really care what I was saying.”
 
-That approach didn’t hold. Over time, the structure remained, but the priority shifted. The question went from “Does it rhyme?” to “Is it mine?” That shift – from control over form to uncertainty about meaning - still defines how he writes.
+That approach didn’t hold. Over time, the structure remained, but the priority shifted. The question went from “Does it rhyme?” to “Is it mine?” That shift – from control over form to uncertainty about meaning – still defines how he writes.
 
 Now, in 2026, he has been making music for over a decade, releasing multiple albums both solo and as part of “So Called Crew.”
 
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__
 
 His writing doesn’t follow a schedule. There are periods when inspiration strikes, and words come quickly, but sometimes that's not the case.
 
@@ -65,7 +65,7 @@ Forcing music rarely works. If anything, it interrupts the process.
 
 What he is working toward is difficult to define even for him: a way of sounding novel without becoming unrecognizable to himself. He describes it as a kind of “rebirth” – not a rejection of what came before, but an attempt to build something new in the most genuine way.
 
-That effort shows up in the shift in his writing. His more mature work leans toward abstraction - complex ideas, internal states, and impressions. More recent lyrics move toward objects and images, specific feelings and themes, physical details and story-lines. The important part for him is to be honest with himself from the beginning.
+That effort shows up in the shift in his writing. His more mature work leans toward abstraction – complex ideas, internal states, and impressions. More recent lyrics move toward objects and images, specific feelings and themes, physical details and story-lines. The important part for him is to be honest with himself from the beginning.
 
 “If you start from something small – something personal – it hits harder. People connect to it more. We’re not as unique as we think.”
 
@@ -75,7 +75,7 @@ He applies the same philosophy to his life. He treats it as an improvisation. Th
 
 ![Iliya handling a record in Rakamakafon. Personal archive.](/assets/uploads/ihh_9420.jpg)
 
-One of the clearest examples of his writing approach is the track “[Bez Dni](https://open.spotify.com/track/36IDGoiq7xGRugkb0HnqcV?si=c9745324696a4e3d).” The title itself shifts depending on how you read it. Separated – the words translate from Bulgarian to “without days.” Put together as one word, they become “bezdni”, meaning “abyss.” The ambiguity is not decorative – it defines the song itself.
+One of the clearest examples of his writing approach is the track “[Bez Dni](https://open.spotify.com/track/36IDGoiq7xGRugkb0HnqcV?si=c9745324696a4e3d).” The title itself shifts depending on how you read it. Separated – the words translate from Bulgarian to “without days.” Put together as one word, they become “bezdni,” meaning “abyss.” The ambiguity is not decorative – it defines the song itself.
 
 The track began as a deliberate constraint when Gena was making an album and had an idea for a song about death. Then Jluch and Grigovor started brainstorming what they could write about. Jluch thought of an old friend who had died at a young age, but Grigovor couldn’t come up with something right away.
 
