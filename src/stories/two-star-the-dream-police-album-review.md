@@ -21,7 +21,7 @@ Yet, when cruising the soundwaves of music streaming platforms, the modern liste
 
 Such is the case with the 2024 album *Two Star and the Dream Police* by Michael Gordon, better known by his stage name Mk.gee. Gordon is no stranger to contradiction as a source of inspiration: just four years before his debut studio album *Two Star* he released his debut mixtape titled *A Museum of Contradiction. Two Star* expands upon this concept, grabbing critics' attention: This [album review](https://www.rollingstone.com/music/music-album-reviews/mk-gee-two-star-and-the-dream-police-1234971328/) published in the Rolling Stone claims “the leap from [*A Museum of Contradiction*] to *Two Star* is massive." *Two Star* ranks 14th out of the 100 best albums of 2024 in the [Rolling Stone](https://www.rollingstone.com/music/music-lists/best-albums-2024-1235031987/cindy-lee-diamond-jubilee-1235032228/) chart, solidifying Mk.gee’s position as an artist who is both critically acclaimed and loved by audiences. 
 
-Soft rock, pop and alternative R&B blend seamlessly while the artist's dreamy vocals create a world that is both sad and hopeful and introduce a narrator who is both present and absent. “New Low,’’ the first of the twelve songs in the track list, welcomes, or rather, hastily opens the door for the listener and rushes them inside. As haphazard and fast-paced as it may be, it manages to set the scene, with the two final lines being: 
+Soft rock, pop and alternative R&B blend seamlessly while the artist's dreamy vocals create a world that is both sad and hopeful and introduce a narrator who is both present and absent. “New Low," the first of the twelve songs in the track list, welcomes, or rather, hastily opens the door for the listener and rushes them inside. As haphazard and fast-paced as it may be, it manages to set the scene, with the two final lines being: 
 
 > *I see you up and down like that*
 >
@@ -41,7 +41,7 @@ Following the track order of the album is crucial for a full-fledged listening e
 
 > *I can shift shapes but I can’t deny,*
 
-once more stressing on the act of hiding one’s true self in pursuit of connection. In “Rylee and I,’’ though, these anxieties have vanished and the narrator basks in the feeling of being completely accepted by her. Rylee, “an angel, divine” is juxtaposed with another female character – Candy, and the eponymous song dedicated to her follows right behind Rylee’s. The lyrical speaker wishes he could reveal his truest self to Rylee, whereas Candy forces him to open up to her: 
+once more stressing on the act of hiding one’s true self in pursuit of connection. In “Rylee and I," though, these anxieties have vanished and the narrator basks in the feeling of being completely accepted by her. Rylee, “an angel, divine” is juxtaposed with another female character – Candy, and the eponymous song dedicated to her follows right behind Rylee’s. The lyrical speaker wishes he could reveal his truest self to Rylee, whereas Candy forces him to open up to her: 
 
 > *Candy is all in my business*
 >
