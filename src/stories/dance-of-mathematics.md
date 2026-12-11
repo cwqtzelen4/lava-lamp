@@ -27,9 +27,9 @@ And repeat this dance forever.
 
 Y = f(x) = x, a perfect diagonal line at 45 degrees, a stretched body with its powerful muscles.
 
-Y = f(x) = x^2, a gentle parabola, described by the slightly curved, lifted arms of the ballerina.
+Y = f(x) = x², a gentle parabola, described by the slightly curved, lifted arms of the ballerina.
 
-Y = f(x) = x^3, an off-set motion – one arm bends downwards, while the other bends upwards.
+Y = f(x) = x³, an off-set motion – one arm bends downwards, while the other bends upwards.
 
 The mesmerizing dance of mathematics.
 
